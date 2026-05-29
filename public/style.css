@@ -1,0 +1,624 @@
+
+/* ================= GLOBAL ================= */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#0f0b1d;
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+/* ================= HEADER ================= */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 7%;
+
+    background:rgba(255,255,255,0.03);
+
+    backdrop-filter:blur(10px);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+/* ================= LOGO ================= */
+
+.logo-section{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo-section img{
+
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.logo-text h2{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#ffb199;
+
+}
+
+.logo-text span{
+
+    font-size:12px;
+
+    color:#ccc;
+
+}
+
+/* ================= NAV ================= */
+
+nav{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:500;
+
+    transition:0.3s;
+
+}
+
+nav a:hover{
+
+    color:#ffb199;
+
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:60px;
+
+    padding:80px 7%;
+
+    min-height:100vh;
+
+}
+
+/* ================= HERO TEXT ================= */
+
+.hero-text{
+
+    flex:1;
+    max-width: 650px;
+
+}
+
+.hero-text h1{
+
+    font-size:clamp(42px,7vw,72px);
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+    font-weight:700;
+
+    background:linear-gradient(
+        to right,
+        #ffffff,
+        #ffb199
+    );
+
+    background-clip:text;
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+.hero-text p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#d8d8d8;
+
+    margin-bottom:35px;
+
+}
+
+/* ================= BUTTON ================= */
+
+.hero-text button,
+form button{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        to right,
+        #ff9966,
+        #ff5e62
+    );
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.hero-text button:hover,
+form button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(255,94,98,0.3);
+
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+
+    flex:1;
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+}
+
+.main-image{
+
+    width:70%;
+
+    height:420px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+}
+
+.side-images{
+
+    width:30%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.side-images img{
+
+    width:100%;
+
+    height:242px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+
+    padding:100px 7%;
+
+    text-align:center;
+
+}
+
+.about h2{
+
+    font-size:48px;
+
+    margin-bottom:25px;
+
+    color:#ffb199;
+
+}
+
+.about p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:2;
+
+    color:#d4d4d4;
+
+    font-size:17px;
+
+}
+
+/* ================= FORM ================= */
+
+.form-section{
+
+    padding:100px 7%;
+
+    text-align:center;
+
+}
+
+.form-section h2{
+
+    font-size:45px;
+
+    margin-bottom:40px;
+
+    color:#ffb199;
+
+}
+
+form{
+
+    max-width:700px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#1b1530;
+
+    color:white;
+
+    font-size:16px;
+
+}
+
+textarea{
+
+    min-height:160px;
+
+    resize:none;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    padding:30px;
+
+    text-align:center;
+
+    background:#120d22;
+
+    color:#aaa;
+
+    font-size:14px;
+
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* LARGE LAPTOPS */
+
+@media (max-width:1200px){
+
+    .hero{
+        gap:40px;
+    }
+
+    .hero-text h1{
+        font-size:60px;
+    }
+
+    .main-image{
+        height:380px;
+    }
+
+    .side-images img{
+        height:180px;
+    }
+}
+
+/* TABLETS */
+
+@media (max-width:992px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+        padding:60px 5%;
+    }
+
+    .hero-text{
+        max-width:100%;
+    }
+
+    .hero-text h1{
+        font-size:50px;
+    }
+
+    .gallery{
+        width:100%;
+        max-width:800px;
+        margin:auto;
+    }
+
+    .main-image{
+        height:400px;
+    }
+
+    .side-images img{
+        height:190px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        padding:15px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    nav a{
+        font-size:15px;
+    }
+
+    .hero{
+        padding:40px 20px;
+        gap:30px;
+    }
+
+    .hero-text h1{
+        font-size:38px;
+        line-height:1.2;
+    }
+
+    .hero-text p{
+        font-size:15px;
+        line-height:1.7;
+    }
+
+    .gallery{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .main-image{
+        width:100%;
+        height:auto;
+        border-radius:20px;
+    }
+
+    .side-images{
+        width:100%;
+        flex-direction:row;
+        gap:10px;
+    }
+
+    .side-images img{
+        width:50%;
+        height:140px;
+        border-radius:15px;
+    }
+
+    .about,
+    .form-section{
+        padding:70px 20px;
+    }
+
+    .about h2,
+    .form-section h2{
+        font-size:36px;
+    }
+
+    .about p{
+        font-size:15px;
+        line-height:1.8;
+    }
+
+    input,
+    textarea{
+        padding:16px;
+    }
+
+    button{
+        width:auto;
+    }
+}
+
+/* SMALL PHONES */
+
+@media (max-width:480px){
+
+    .logo-section{
+        flex-direction:column;
+        text-align:center;
+        gap:10px;
+    }
+
+    .logo-section img{
+        width:50px;
+        height:50px;
+    }
+
+    .logo-text h2{
+        font-size:20px;
+    }
+
+    .logo-text span{
+        font-size:11px;
+    }
+
+    nav{
+        gap:10px;
+    }
+
+    nav a{
+        font-size:14px;
+    }
+
+    .hero{
+        padding:30px 15px;
+    }
+
+    .hero-text h1{
+        font-size:30px;
+    }
+
+    .hero-text p{
+        font-size:14px;
+    }
+
+    .hero-text button,
+    form button{
+        width:100%;
+        padding:15px;
+        font-size:15px;
+    }
+
+    .main-image{
+        border-radius:18px;
+    }
+
+    .side-images{
+        flex-direction:column;
+    }
+
+    .side-images img{
+        width:100%;
+        height:180px;
+    }
+
+    .about h2,
+    .form-section h2{
+        font-size:28px;
+    }
+
+    .about p{
+        font-size:14px;
+    }
+
+    input,
+    textarea{
+        padding:14px;
+        font-size:14px;
+    }
+
+    footer{
+        padding:20px;
+        font-size:12px;
+    }
+}
+
+/* EXTRA SMALL DEVICES */
+
+@media (max-width:320px){
+
+    .hero-text h1{
+        font-size:26px;
+    }
+
+    nav a{
+        font-size:13px;
+    }
+
+    .about h2,
+    .form-section h2{
+        font-size:24px;
+    }
+}
